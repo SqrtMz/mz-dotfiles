@@ -7,7 +7,6 @@
 	nixpkgs.config.allowUnfree = true;
 
 	imports = [
-		../modules/zsh/zsh.nix
 	];
 
 	home.packages = with pkgs; [

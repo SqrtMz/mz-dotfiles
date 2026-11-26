@@ -90,3 +90,5 @@ x-scheme-handler/unityhub=unityhub.desktop
 x-scheme-handler/deadlock-mod-manager=deadlock-mod-manager-handler.desktop
 x-scheme-handler/deadlock-modmanager=deadlock-mod-manager-handler.desktop
 x-scheme-handler/dlmm=deadlock-mod-manager-handler.desktop
+x-scheme-handler/sacredfire=sacredfire.desktop
+x-scheme-handler/discord-1560408801704943708=discord-1560408801704943708.desktop

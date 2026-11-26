@@ -20,22 +20,12 @@
 	imports = [
 		../modules/themes/themes.nix
 		../modules/waybar/waybar.nix
-		../modules/zsh/zsh.nix
 	];
 
 	home.packages = with pkgs; [
 		corefonts
 		google-fonts
 	];
-
-	xdg = {
-		enable = true;
-
-		userDirs = {
-			enable = true;
-			createDirectories = true;
-		};
-	};
 	
 	# Let Home Manager install and manage itself.
 	programs.home-manager.enable = true;

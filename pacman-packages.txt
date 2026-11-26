@@ -237,6 +237,7 @@ ufw
 unrar
 unzip
 uv
+v4l2loopback-dkms
 vcpkg
 vdpauinfo
 ventoy-bin
@@ -311,4 +312,3 @@ xorg-xwud
 xournalpp
 zip
 zsh
-zsh-completions
