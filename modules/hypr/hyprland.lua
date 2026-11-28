@@ -220,7 +220,7 @@ hl.window_rule({
 
 	float = true,
 	size = { 1280, 720 },
-	move = { "monitor_w/4", "monitor_h/4" },
+	-- move = { "monitor_w/4", "monitor_h/4" },
 })
 
 hl.window_rule({
@@ -232,6 +232,19 @@ hl.window_rule({
 	},
 
 	float = true,
+	size = { 1600, 900 },
+})
+
+hl.window_rule({
+	name = "luciole-file-pickers",
+
+	match = {
+		class = "dev.noctalia.luciole-chooser",
+		title = ".*"
+	},
+
+	float = true,
+	size = { 1600, 900 },
 })
 
 hl.window_rule({
@@ -256,18 +269,18 @@ hl.window_rule({
 	fullscreen = true;
 })
 
-hl.window_rule({
-	name = "flameshot-save-screenshot",
+-- hl.window_rule({
+-- 	name = "flameshot-save-screenshot",
 
-	match = {
-		class = "flameshot",
-		title = "Save screenshot",
-	},
+-- 	match = {
+-- 		class = "flameshot",
+-- 		title = "Save screenshot",
+-- 	},
 
-	float = true,
-	size = { 1280, 720 },
-	move = { "monitor_w/4", "monitor_h/4" },
-})
+-- 	float = true,
+-- 	size = { 1280, 720 },
+-- 	move = { "monitor_w/4", "monitor_h/4" },
+-- })
 
 hl.window_rule({
 	name = "supress-maximize-events",

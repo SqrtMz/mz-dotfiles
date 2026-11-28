@@ -3,7 +3,6 @@ aircrack-ng
 amd-ucode
 android-tools
 arch-install-scripts
-archlinux-xdg-menu
 ark
 aspnet-runtime
 aspnet-targeting-pack
@@ -83,6 +82,7 @@ linux-firmware
 linux-zen
 linux-zen-headers
 looking-glass
+luciole-git
 mangohud
 meson
 mkinitcpio
