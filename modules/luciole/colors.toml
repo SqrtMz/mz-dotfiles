@@ -1,0 +1,36 @@
+[dark]
+primary = "#89b4fa"             # blue
+on_primary = "#1e1e2e"          # base
+primary_container = "#45475a"   # surface1
+on_primary_container = "#f5f5f5"
+
+secondary = "#b4befe"           # lavender
+on_secondary = "#1e1e2e"        # base
+secondary_container = "#45475a" # surface1
+on_secondary_container = "#f5f5f5"
+
+tertiary = "#cba6f7"            # mauve
+on_tertiary = "#1e1e2e"         # base
+tertiary_container = "#45475a"  # surface1
+on_tertiary_container = "#f5f5f5"
+
+error = "#f38ba8"               # red
+on_error = "#1e1e2e"            # base
+error_container = "#45475a"     # surface1
+on_error_container = "#f5f5f5"
+
+surface = "#1e1e2e"             # base
+on_surface = "#f5f5f5"
+on_surface_variant = "#cdd6f4"  # text
+
+surface_container_low = "#181825"     # mantle
+surface_container = "#313244"         # surface0
+surface_container_high = "#45475a"    # surface1
+surface_container_highest = "#585b70" # surface2
+
+outline_variant = "#6c7086"     # overlay0
+shadow = "#11111b"              # crust
+scrim = "#11111b"               # crust
+
+hover = "#45475a"               # surface1
+on_hover = "#f5f5f5"

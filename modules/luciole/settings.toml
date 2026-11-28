@@ -1,0 +1,18 @@
+schema_version = 1
+
+[browser]
+chooser_grid_icon_size = 32
+chooser_list_icon_size = 16
+chooser_show_hidden = true
+chooser_start_folder = "last"
+color_scheme = "dark"
+expandable_folders = true
+filename_truncation = "end"
+grid_icon_size = 32
+list_icon_size = 16
+show_hidden = true
+show_network = false
+show_preview = false
+show_sidebar = true
+thumbnail_policy = "all"
+view_mode = "list"
