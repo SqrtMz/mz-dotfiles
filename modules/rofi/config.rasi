@@ -2,6 +2,7 @@ configuration {
 	show-icons: true;
 	sidebar-mode: true;
 	parse-known-hosts: false;
+	drun-match-fields: "name";
 
 	click-to-exit: true;
     kb-cancel: "Escape,MousePrimary,MouseSecondary";

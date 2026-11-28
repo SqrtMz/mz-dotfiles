@@ -1,7 +1,7 @@
 [Added Associations]
 application/java-archive=org.kde.ark.desktop;
 application/octet-stream=code.desktop;
-application/pdf=org.kde.okular.desktop;
+application/pdf=org.kde.okular.desktop;com.github.johnfactotum.Foliate.desktop;
 application/schema+json=com.microsoft.VSCode.desktop;
 application/vnd.tcpdump.pcap=org.wireshark.Wireshark.desktop;
 application/x-extension-htm=firefox.desktop;
@@ -38,11 +38,15 @@ x-scheme-handler/https=firefox.desktop;
 x-scheme-handler/tg=org.telegram.desktop.desktop;
 x-scheme-handler/tonsite=org.telegram.desktop.desktop;
 x-scheme-handler/unityhub=unityhub.desktop;
+application/vnd.oasis.opendocument.text=ai.storyteller.wordcraft.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=ai.storyteller.wordcraft.desktop;
+application/vnd.oasis.opendocument.spreadsheet=ai.storyteller.gridcraft.desktop;
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=ai.storyteller.gridcraft.desktop;
 
 [Default Applications]
 application/java-archive=org.kde.ark.desktop;
 application/octet-stream=code.desktop;
-application/pdf=org.kde.okular.desktop;
+application/pdf=ai.storyteller.pdfcraft.desktop
 application/schema+json=com.microsoft.VSCode.desktop;
 application/vnd.tcpdump.pcap=org.wireshark.Wireshark.desktop;
 application/x-extension-htm=firefox.desktop
@@ -94,3 +98,9 @@ x-scheme-handler/tg=org.telegram.desktop.desktop
 x-scheme-handler/tonsite=org.telegram.desktop.desktop
 x-scheme-handler/unityhub=unityhub.desktop
 x-scheme-handler/unknown=firefox.desktop
+application/vnd.oasis.opendocument.text=ai.storyteller.wordcraft.desktop
+application/vnd.openxmlformats-officedocument.presentationml.presentation=ai.storyteller.deckcraft.desktop
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=ai.storyteller.wordcraft.desktop
+application/vnd.oasis.opendocument.presentation=ai.storyteller.deckcraft.desktop
+application/vnd.oasis.opendocument.spreadsheet=ai.storyteller.gridcraft.desktop
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=ai.storyteller.gridcraft.desktop

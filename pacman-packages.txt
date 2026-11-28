@@ -3,7 +3,6 @@ aircrack-ng
 amd-ucode
 android-tools
 arch-install-scripts
-ark
 aspnet-runtime
 aspnet-targeting-pack
 autoconf-archive
@@ -29,7 +28,6 @@ discord
 dnsmasq
 docker
 docker-compose
-dolphin
 dosfstools
 dotnet-runtime
 dotnet-sdk
@@ -44,7 +42,6 @@ fuse2
 fzf
 gamemode
 ghidra
-gimp
 git
 git-lfs
 gnome-keyring
@@ -54,6 +51,9 @@ grim
 grub
 gst-plugin-pipewire
 gthumb
+gvfs-gphoto2
+gvfs-mtp
+gvfs-smb
 help2man
 hyprland
 hyprpolkitagent
@@ -62,19 +62,16 @@ img2pdf
 inetutils
 inkscape
 jdk-openjdk
+jdk8-openjdk
 jetbrains-toolbox
-kdenlive
 kdsoap-ws-discovery-client
 keepassxc
-kio-fuse
 kitty
 krita
-kwallet
 lib32-mesa
 lib32-readline
 lib32-vulkan-radeon
 libappimage
-libreoffice-fresh
 libseccomp
 libvirt
 libwebp-utils
@@ -100,7 +97,6 @@ npm
 ntfs-3g
 nvtop
 obs-studio
-okular
 opencode
 optipng
 otf-aurulent-nerd
@@ -145,7 +141,6 @@ rofi
 rust
 satty
 schedtool
-signon-kwallet-extension
 slurp
 smartmontools
 squashfs-tools
