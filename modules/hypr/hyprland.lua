@@ -4,7 +4,7 @@
 -- /___/\_, /_/  \__/_/  /_//__/
 --       /_/
 
-local file_manager = "dolphin"
+local file_manager = "luciole"
 local menu = "rofi -show drun"
 local terminal = "kitty"
 
