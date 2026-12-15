@@ -62,7 +62,7 @@ exec ~/mz-dotfiles/scripts/autorun.sh
 
     # Start your launcher
     bindsym $mod+w exec $menu
-    bindsym $mod+e exec dolphin
+    bindsym $mod+e exec luciole
     bindsym $mod+v exec cliphist list | rofi -dmenu | cliphist decode | wl-copy
 
 
